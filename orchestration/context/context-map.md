@@ -23,6 +23,9 @@ Generated: 2026-12-25
   - **Groupthink — NEEDS-REFINEMENT**: evidence-family counting is an improvement; two non-Gemini, non-Σ-BOUNDARY execution-evidence sources still thin.
 - Dispatch record: grok-1 was sent the two ChatGPT round-3 replies (source-relative NAEAP repair, 001A/B/C split, four-position ontology, A–B-05 coupling matrix) via the live conversation at grok.com/c/e37a396f; response captured verbatim above.
 
+- Follow-up grok-1 exploration turns harvested: hysteresis measurement protocols (`orchestration/artifacts/grok-1-hysteresis-protocols.md`), Preisach applications (`orchestration/artifacts/grok-1-preisach-applications.md`), memory-foam physics (`orchestration/artifacts/grok-1-memory-foam-note.md`). Full thread: `orchestration/responses/grok-1-round-3-full-thread.md` (29.6K chars).
+- **Boundary-memory isolation protocol written**: `orchestration/investigations/I4-existence-edge-collapse/boundary-memory-isolation-protocol.md` — the minimal paired-system falsifiable test (B retains prior boundary geometry, P does not; divergence surviving bulk-state matching = non-rephrasable signature). Hysteresis/Preisach protocols designated controls; memory foam designated negative control (bulk process memory).
+
 ## Round-2 Update (2026-12-25)
 - 7th conversation grok-1 (Grok) onboarded as independent outside-view reviewer; its round-2 critique: NAEAP-001 rejected (ill-typed ⪯ + vacuous exemption clause), boundary-constitution needs a falsifiable differentiator, dimensions form a dependency graph not an orthogonal basis, Gemini-lineage groupthink flagged.
 - Round-2 synthesis: `orchestration/investigations/synthesis-2026-12-25-round-2.md`. I3 frozen as cross-orchestration negative result: `orchestration/investigations/I3-album-prime-isomorphism/i3-freeze-record.md`.

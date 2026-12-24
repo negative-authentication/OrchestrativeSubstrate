@@ -111,3 +111,7 @@ Source: `orchestration/responses/grok-1-round-3-verdict.md` (harvested from live
 Open artifacts produced by this verdict:
 1. NAEAP-001 final form → needs the two external locks; otherwise downgrade to stipulative.
 2. Boundary-memory experiment → the paired-system hysteresis protocol is the first falsifiable test separating boundary-constitution from process ontology.
+
+### Follow-up (2026-12-25, same session)
+
+Three grok-1 exploration turns (hysteresis protocols, Preisach, memory foam) harvested and consolidated. Outcome: no existing complex-systems protocol isolates boundary memory from bulk/process memory — kinetic hysteresis, return-point memory, and dynamic loop area all measure distributed or bulk memory. The **paired-system isolation protocol** is now written up as an open experiment (`I4-existence-edge-collapse/boundary-memory-isolation-protocol.md`). Memory foam evaluated and rejected as differentiator (bulk relaxation near T_g); designated negative control.
