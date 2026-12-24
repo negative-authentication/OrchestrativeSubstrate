@@ -37,6 +37,28 @@ Residual dependence on a prior boundary **as boundary** — not reducible to bul
 
 **Memory foam (viscoelastic polyurethane):** clear measurable recovery lag + open hysteresis loop, but the lag is bulk polymer-chain segmental relaxation near $T_g$; the outer surface is passive; no prior-boundary-geometry degree of freedom is retained. → Designated **negative control** (bulk process memory exemplar).
 
+## Hypothesis variant — memory as a separate relational manifold (proposed 2026-12-25)
+
+Node proposal: keep memory **neither** in the bulk state **nor** as a property of the boundary manifold itself, but on a **separate relational manifold** coupled to the state manifold.
+
+$$M_{t+1} = G_m(M_t,\, C_t,\, X_t,\, u_t), \qquad C_{t+1} = G(C_t,\, X_t,\, u_t,\, \phi(M_t))$$
+
+where $M_t$ is the memory manifold (prior boundary geometries and their relational imprints), $C_t$ the boundary configuration, and $\phi$ a (possibly weak, possibly one-directional) coupling map. This makes Thread A's recursive-constitutive interpretation explicit: memory participates in constituting $C_{t+1}$ without being recoverable from $C_t$ or $X_t$ alone.
+
+**How it instantiates the paired-system protocol:**
+- **System B** = state + memory manifold ($M$ exists, $\phi \neq 0$). The "recoverable auxiliary" holding the prior boundary geometry *is* $M$.
+- **System P** = same state manifold, no $M$ (or $M$ present but $\phi = 0$ — a sharper ablation: decoupling tests whether $M$'s influence is causal, not merely co-present).
+- Verdict rule unchanged: divergence in boundary-order-parameter recovery surviving bulk-state matching.
+
+**Non-rephrasability requirement (this variant's load-bearing condition):** a separate manifold is exactly the "enlarged process state" absorbable case Grok flagged — if $M_t$ is recoverable from bulk observables, the hypothesis collapses to process ontology with hidden bulk variables. The variant is therefore only distinct if it carries a **non-observability-from-bulk** condition:
+
+- $M_t$ is not identifiable from any finite-time trajectory of $(C, X)$ alone (unobservable auxiliary), **and**
+- $M$ carries path structure (prior boundary geometry classes) that changes the *support or spectrum* of the recovery kernel $\phi$, not merely its timescale — otherwise it reduces to slow bulk variables with long $\tau$.
+
+Under both conditions, the paired experiment tests the manifold directly: B vs P diverges in recovery shape (not just lag), and the divergence tracks manipulated $M$-content (varied prior boundary geometry, everything else fixed).
+
+**Relation to prior artifacts:** generalizes Σ-BOUNDARY's hidden-bulk-node kernel $K(t)=e^{-3t}/11\,T$ (single-exponential, bulk-resident) to a structured relational carrier; supplies the concrete implementation of "recoverable auxiliary" in the protocol's step 2.
+
 ## Candidate positive exemplars (untested)
 
 - Autopoietic artificial chemistry (Varela-style): recovery after boundary dissolution depends on whether organizational closure re-establishes the same boundary before internal components dissipate.
