@@ -95,3 +95,19 @@ Open for round 3:
 5. Frozen I3 record + ck_asm_record_v2 schema freeze (draft-level only).
 
 Constraint preserved from round 1: the 5202/5194 residual is not promotable evidence of conclusion-changing compression; no verified such case exists in the accessible corpus.
+
+
+## Round-3 grok-1 verdict (2026-12-25, appended)
+
+Source: `orchestration/responses/grok-1-round-3-verdict.md` (harvested from live grok.com conversation e37a396f).
+
+| Question | Mark | Substance |
+|---|---|---|
+| Q1 NAEAP repairs (source-relative / 001A/B/C) | NEEDS-REFINEMENT | Vacuity paths remain: exemption re-labeling, post-hoc Γ tightening, dependency-packing into claim tuple. Two external locks required: closed evidence signature + pre-declared warrant scale. |
+| Q2 Boundary-constitution ontology | NEEDS-REFINEMENT | Concrete differentiator given: hysteresis of boundary relaxation (recovery lag + path-dependent memory of prior boundary geometry after dissolution, bulk equilibrated). Anchors: Hartich & Godec PRX 2020/21, autocatalytic dynamic hysteresis, return-point memory. Paired-system isolation protocol proposed (B retains boundary geometry, P does not). |
+| Q3 Orthogonality rewording | ACCEPTED | "Independently distinguishable axes of investigation with tracked coupling." |
+| Groupthink | NEEDS-REFINEMENT | Family-counting adopted; external execution evidence still thin (2 non-Gemini, non-Σ-BOUNDARY sources). |
+
+Open artifacts produced by this verdict:
+1. NAEAP-001 final form → needs the two external locks; otherwise downgrade to stipulative.
+2. Boundary-memory experiment → the paired-system hysteresis protocol is the first falsifiable test separating boundary-constitution from process ontology.
