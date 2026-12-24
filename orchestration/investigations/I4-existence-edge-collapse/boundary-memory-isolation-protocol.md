@@ -43,7 +43,11 @@ Node proposal: keep memory **neither** in the bulk state **nor** as a property o
 
 $$M_{t+1} = G_m(M_t,\, C_t,\, X_t,\, u_t), \qquad C_{t+1} = G(C_t,\, X_t,\, u_t,\, \phi(M_t))$$
 
-where $M_t$ is the memory manifold (prior boundary geometries and their relational imprints), $C_t$ the boundary configuration, and $\phi$ a (possibly weak, possibly one-directional) coupling map. This makes Thread A's recursive-constitutive interpretation explicit: memory participates in constituting $C_{t+1}$ without being recoverable from $C_t$ or $X_t$ alone.
+where $M_t$ is the memory manifold (prior boundary geometries and their relational imprints), $C_t$ the boundary configuration, and $\phi$ the coupling map. **Node refinement: $\phi$ is direct relational embedding** — memory content enters as first-class relational structure among the components of $C$ itself, not as an external forcing term or a decaying kernel:
+
+$$\phi: M \to \mathrm{Rel}(C), \qquad \text{imprints of prior boundary geometry embedded directly as admissible relations in } C_{t+1}.$$
+
+Memory is then not a *variable* influencing dynamics but *relational structure* constraining them — which makes Thread A's recursive-constitutive interpretation explicit: memory participates in constituting $C_{t+1}$ without being recoverable from $C_t$ or $X_t$ alone.
 
 **How it instantiates the paired-system protocol:**
 - **System B** = state + memory manifold ($M$ exists, $\phi \neq 0$). The "recoverable auxiliary" holding the prior boundary geometry *is* $M$.
@@ -52,10 +56,10 @@ where $M_t$ is the memory manifold (prior boundary geometries and their relation
 
 **Non-rephrasability requirement (this variant's load-bearing condition):** a separate manifold is exactly the "enlarged process state" absorbable case Grok flagged — if $M_t$ is recoverable from bulk observables, the hypothesis collapses to process ontology with hidden bulk variables. The variant is therefore only distinct if it carries a **non-observability-from-bulk** condition:
 
-- $M_t$ is not identifiable from any finite-time trajectory of $(C, X)$ alone (unobservable auxiliary), **and**
-- $M$ carries path structure (prior boundary geometry classes) that changes the *support or spectrum* of the recovery kernel $\phi$, not merely its timescale — otherwise it reduces to slow bulk variables with long $\tau$.
+- **Lossy embedding:** $\phi$ is not injectively invertible from any single state or finite-time trajectory of $(C, X)$ — distinct prior boundary geometry classes may collapse to the same embedded relation set at a given time, so no finite observation identifies $M_t$ uniquely (preserves the non-observability condition despite the embedding being *direct*), **and**
+- **First-class relational content:** embedded imprints are part of $C$'s admissible relation set, so recovery dynamics treat them as structural constraints on which configurations are re-formable — they change the *support* of the recovery dynamics (which boundary geometries are reachable), not merely its timescale. Otherwise the variant reduces to slow bulk variables with long $\tau$.
 
-Under both conditions, the paired experiment tests the manifold directly: B vs P diverges in recovery shape (not just lag), and the divergence tracks manipulated $M$-content (varied prior boundary geometry, everything else fixed).
+Under both conditions, the paired experiment tests the manifold directly: B vs P diverges in recovery *shape* (which geometries re-form), not just lag, and the divergence tracks manipulated $M$-content (varied prior boundary geometry, everything else fixed).
 
 **Relation to prior artifacts:** generalizes Σ-BOUNDARY's hidden-bulk-node kernel $K(t)=e^{-3t}/11\,T$ (single-exponential, bulk-resident) to a structured relational carrier; supplies the concrete implementation of "recoverable auxiliary" in the protocol's step 2.
 
