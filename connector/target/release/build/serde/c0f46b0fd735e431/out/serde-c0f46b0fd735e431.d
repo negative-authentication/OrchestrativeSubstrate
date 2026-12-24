@@ -1,0 +1,14 @@
+/home/grave/Projects/OrchestrativeSubstrate/connector/target/release/build/serde/c0f46b0fd735e431/out/serde-c0f46b0fd735e431.d: /home/grave/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /home/grave/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /home/grave/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /home/grave/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /home/grave/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /home/grave/Projects/OrchestrativeSubstrate/connector/target/release/build/serde/ee66f8b2694224f6/out/private.rs
+
+/home/grave/Projects/OrchestrativeSubstrate/connector/target/release/build/serde/c0f46b0fd735e431/out/libserde-c0f46b0fd735e431.rlib: /home/grave/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /home/grave/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /home/grave/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /home/grave/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /home/grave/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /home/grave/Projects/OrchestrativeSubstrate/connector/target/release/build/serde/ee66f8b2694224f6/out/private.rs
+
+/home/grave/Projects/OrchestrativeSubstrate/connector/target/release/build/serde/c0f46b0fd735e431/out/libserde-c0f46b0fd735e431.rmeta: /home/grave/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /home/grave/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /home/grave/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /home/grave/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /home/grave/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /home/grave/Projects/OrchestrativeSubstrate/connector/target/release/build/serde/ee66f8b2694224f6/out/private.rs
+
+/home/grave/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs:
+/home/grave/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs:
+/home/grave/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs:
+/home/grave/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs:
+/home/grave/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs:
+/home/grave/Projects/OrchestrativeSubstrate/connector/target/release/build/serde/ee66f8b2694224f6/out/private.rs:
+
+# env-dep:OUT_DIR=/home/grave/Projects/OrchestrativeSubstrate/connector/target/release/build/serde/ee66f8b2694224f6/out

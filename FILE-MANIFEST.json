@@ -1,0 +1,642 @@
+{
+  "created_local_date": "2026-12-25",
+  "timezone": "Australia/Adelaide",
+  "kind": "reconstructed project handoff and available file history",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2182,
+      "sha256": "460b845e89ff4b0bd497c3460c12b89bd36f6de5db3b787ef11b0a1385e635a3"
+    },
+    {
+      "path": "context/HANDOFF.md",
+      "bytes": 7000,
+      "sha256": "87624a8be3b3844ea91017aec349d58ddd6bf39fcc5c7f2c6e6af363a327d30d"
+    },
+    {
+      "path": "context/LOCAL-OPERATIONS.md",
+      "bytes": 8035,
+      "sha256": "32dce01db6f5e8304dc6b77b7745477ab46c492bb1db106ee888ec2c083cf3ab"
+    },
+    {
+      "path": "context/RESEARCH-HISTORY.md",
+      "bytes": 13193,
+      "sha256": "7e6c17d44f6eb32f9a28a1f2af80fa4e768c438ee5ca420abdf65cea1e3e4886"
+    },
+    {
+      "path": "index/extracted-reconstruction.json",
+      "bytes": 3094540,
+      "sha256": "3daa7d9bc3d35b6019488d3a159d4f4f2c4103d1d7402fbe5e22391faa7dc837"
+    },
+    {
+      "path": "index/library-recovery.json",
+      "bytes": 15386,
+      "sha256": "6d27a74be2a8f4961e3bca9a6cd2b8e6a14107f55361e9050bc47374691edacf"
+    },
+    {
+      "path": "index/workspace-library-links.json",
+      "bytes": 2429,
+      "sha256": "8cf7c5d0a9fc688f18e97004795b2f2f4dd9ccd70a391e294e5f2bbed44a4555"
+    },
+    {
+      "path": "library/file_000000001374820baaa31379bad236de/contact.jpg",
+      "bytes": 185179,
+      "sha256": "1d2386b333343aeba7985ae63a25dedde1a4c6379943b5d61fef66f744999fdf"
+    },
+    {
+      "path": "library/file_00000000a0ac820b8bf3122d3f751526/contact2.jpg",
+      "bytes": 433940,
+      "sha256": "8774443b92bfd3b1f6c5d4d814b1745cacf50199a73fd57becf9684e241da5e8"
+    },
+    {
+      "path": "library/libfile_0a982ac95a848191884c572bef83d74a/DRME-T2-RECON-C-v0.1.0-exp-report.md",
+      "bytes": 13705,
+      "sha256": "ae53c66541491123bd62a99f1827aa56c39f8cff1bd0d6585123c5c90d7cd860"
+    },
+    {
+      "path": "library/libfile_0b9603d85a6081919c30beb788233609/DRME-T2-BUILD-H-v0.1.3-exp(4).zip",
+      "bytes": 63741,
+      "sha256": "cdc3913592474c35d91dce758a786f034c339314106853a69e7838b6672b9887"
+    },
+    {
+      "path": "library/libfile_0c9e25ccfd3c8191b5868c02c56407e4/DRME-T2-BUILD-H-v0.1.3-exp(2).zip",
+      "bytes": 63741,
+      "sha256": "cdc3913592474c35d91dce758a786f034c339314106853a69e7838b6672b9887"
+    },
+    {
+      "path": "library/libfile_200d16cd88488191b3de238e0c64ade3/Drme_V0_1_2_Draft_T1_Reconciled_Specification.md",
+      "bytes": 59349,
+      "sha256": "303e071caef62394aeb6105d4145d904d52ab9555ff7c3f26eff909fb49d10bd"
+    },
+    {
+      "path": "library/libfile_26a5ec5c20ec8191a09dc9edf3dde3df/Sigma-CODEX-R05-GEN-independent-validation(1).zip",
+      "bytes": 20778,
+      "sha256": "4825c038fd7bda69611bffbb413a93d6176a6f256b768d979b636c1d42f5221a"
+    },
+    {
+      "path": "library/libfile_2f69be5b5ac8819180506d90cf7ac3fa/DRME-T2-BUILD-H-v0.1.5-exp.zip",
+      "bytes": 29091,
+      "sha256": "01b954f1a2e2e91f8e8067caef17e0ca0a8a1baf403543445189f0e2398140cd"
+    },
+    {
+      "path": "library/libfile_34a17c8879b081918ea2c0cf0a76bae2/DRME T2 Muse adversarial evidence bundle.zip",
+      "bytes": 489878,
+      "sha256": "9db15b2fcd8dee7edcb62bd1648d2eb9dfbc2067354099959fcbc118b2d54581"
+    },
+    {
+      "path": "library/libfile_3c52810beed08191879d505581fbdfd3/IMG_3585.jpeg",
+      "bytes": 348614,
+      "sha256": "e303926b06cdac4e233fac9c6afb5cc3a17b0bd4785dee40bf54ca8d481e4919"
+    },
+    {
+      "path": "library/libfile_484ad9bfcf848191906b7439e9199c8b/DRME-T1-Nacre-Review-Bundle(1).zip",
+      "bytes": 96108,
+      "sha256": "9f9b6927f4f1599692b175b18c142e1a3873eef048661b138272d6756fe09738"
+    },
+    {
+      "path": "library/libfile_4acb936a27b0819180a7b43887481b17/DRME-T2-NACRE-v0.1.0(1).zip",
+      "bytes": 288223,
+      "sha256": "45be1546ee72c310354beab6f4c926916bdea58a1b63d3c0599a09f9cc61418b"
+    },
+    {
+      "path": "library/libfile_5ab01d5ed2cc81919cf26fdabe0e3d49/DRME-T2-Second-Order-Nacre-Design(1).zip",
+      "bytes": 154179,
+      "sha256": "24ddc65fc484d2d0784d282dc629547bb3af66deb4ec9e20386daabd901ad608"
+    },
+    {
+      "path": "library/libfile_605f121c37c081919177c449b260e238/DRME-T2-BUILD-H-v0.1.3-exp.zip",
+      "bytes": 63741,
+      "sha256": "cdc3913592474c35d91dce758a786f034c339314106853a69e7838b6672b9887"
+    },
+    {
+      "path": "library/libfile_67573376922c81918deac248fb147619/IMG_3593.png",
+      "bytes": 351389,
+      "sha256": "6796a3b594537d7aced6a7b7cd443a3ae198fb66c459203dfd0a246929d4e489"
+    },
+    {
+      "path": "library/libfile_6c12bf598d24819197cb93d0645ac5b7/DRME-T2-NACRE-CROSS-v0.1.1-review.zip",
+      "bytes": 1203426,
+      "sha256": "816ce20afa526eca2f5b198569879d3484e3af34e850b9ad0a1564546128aa3c"
+    },
+    {
+      "path": "library/libfile_6cc99171422081918e5115d51035fc96/DRME-T2-NACRE-CROSS-v0.1.0.zip",
+      "bytes": 95300,
+      "sha256": "3470012a23456c33fdcbaa5ad8ad39d9f60052e893bc16c52d6c40477f4b37d5"
+    },
+    {
+      "path": "library/libfile_7108125de5088191b03c1775ee5e4a5d/Sigma-CODEX-Historical-Release-v2(1).zip",
+      "bytes": 127623,
+      "sha256": "412f9071f9a3aa8b20c1e57eaf86b674141fc9544b88a8bf5acd98fe7d3a7dd4"
+    },
+    {
+      "path": "library/libfile_7175e77f16688191864b4a45b75dd4d8/DRME-T1-Nacre-Review-Bundle.zip",
+      "bytes": 96108,
+      "sha256": "9f9b6927f4f1599692b175b18c142e1a3873eef048661b138272d6756fe09738"
+    },
+    {
+      "path": "library/libfile_7513eab87c14819187bbd3ae56b5df31/Sigma-CODEX-All-Historical-Variations(1).zip",
+      "bytes": 6263,
+      "sha256": "f6b1793bed5c64b01627b20661c50a23e47dfaa4b7ceb5861ea44e7b8af146a4"
+    },
+    {
+      "path": "library/libfile_75d5ff80e9e4819190ab6b241e604fa0/DRME-T1-R-Nacre-Independent-Review.zip",
+      "bytes": 121135,
+      "sha256": "64448a6456bcb4466354ab659795ab8efa47be8250cb0d5ac54a9a88f575ba9a"
+    },
+    {
+      "path": "library/libfile_777015d9d9ac819188f4ef72fb34d2de/DRME-T2-NACRE-v0.1.0.zip",
+      "bytes": 288223,
+      "sha256": "45be1546ee72c310354beab6f4c926916bdea58a1b63d3c0599a09f9cc61418b"
+    },
+    {
+      "path": "library/libfile_8389c22daf548191ab677025d80f23fe/IMG_3581.jpeg",
+      "bytes": 299957,
+      "sha256": "018ca48dd2da3ae08a37f9229bc7fa4c46d8e1e5d4ded262690b77aaeb804056"
+    },
+    {
+      "path": "library/libfile_87679a8a4d00819180b6c7efc83b5dda/Sigma-CODEX-R042-validation(1).zip",
+      "bytes": 37941,
+      "sha256": "259293d8b266558996eba012a7243f23e1bf34517adab4b72e85779a68cf0087"
+    },
+    {
+      "path": "library/libfile_8bb103e6ab508191ae9c5abc69e81764/T1-comparison.md",
+      "bytes": 21253,
+      "sha256": "ca314666cd74fa7feba3356c548dbdae8bc7f206af45a1b26f5e7c96db0c9193"
+    },
+    {
+      "path": "library/libfile_8c6be96d45bc8191ad57bf55649da6ca/Sigma-ERC-ECI-v01-independent-review(1).zip",
+      "bytes": 24764,
+      "sha256": "08ab6fd52c15151284677721850f17b7510bc53ba4c5d5498c28a627b9e6be10"
+    },
+    {
+      "path": "library/libfile_8d87395771108191912e2ad819bcc9e7/DRME-T2-RECON-C-v0.1.0-exp.zip",
+      "bytes": 1425785,
+      "sha256": "2a827d99f01247adaef6f259722d96e0dd527ed52d5abdd2ac6913bd2c1b4354"
+    },
+    {
+      "path": "library/libfile_8ee169f13de48191b57cf7fda5267f32/DRME-T1-comparison.zip",
+      "bytes": 14886,
+      "sha256": "f9e1a655e83eb67b42353393db22a5c32b7b648fc4dfdc21de98f9911856703b"
+    },
+    {
+      "path": "library/libfile_92f620d3cffc8191a0b5995b59b4de9c/Sigma-ERC-ECI-v011-independent-review(1).zip",
+      "bytes": 29832,
+      "sha256": "bddc26d5aa7e314b7cdc506f8646071de76cdd32e3d948dd4c2b6c9291a412a7"
+    },
+    {
+      "path": "library/libfile_9473ad8323d88191afda2f1efd7a72ca/DRME-T2-NACRE-CROSS-v0.1.1-review(1).zip",
+      "bytes": 1203426,
+      "sha256": "816ce20afa526eca2f5b198569879d3484e3af34e850b9ad0a1564546128aa3c"
+    },
+    {
+      "path": "library/libfile_984d580452e08191ae1fa9fd7e247d5d/Sigma-CODEX-R041-validation(1).zip",
+      "bytes": 50260,
+      "sha256": "577be12be7215163824e319d93d16a6a880e2a7d1d23a519fe773bdde5af5277"
+    },
+    {
+      "path": "library/libfile_9999c1505a388191be538c13ba5b6d5a/Sigma-ERC-ECI-v0.1.1(1).zip",
+      "bytes": 22501,
+      "sha256": "aae843224e41f6da55e71e27afbfd5dbf167ad9cd79957360e145f86f0ffc3bc"
+    },
+    {
+      "path": "library/libfile_b1e74b1e1f8c81918577e33df9b3676c/substrate(1).py",
+      "bytes": 5192,
+      "sha256": "783374c22bcb7036c852725ca83967e6a54209b751adc1b0840a4fcb36f20292"
+    },
+    {
+      "path": "library/libfile_b3774c4b12c88191838a50cf995fe4bb/drme-trace(1).py",
+      "bytes": 4131,
+      "sha256": "e8bf04ca142a7ada6d2190dbb5479e87f331ad672a2aad2ba7135cafd0b3c39d"
+    },
+    {
+      "path": "library/libfile_b890f4f390488191a0b6ed923f149b8b/Sigma-SHM-001-design-v01(1).zip",
+      "bytes": 7480,
+      "sha256": "08d80289fc9a9513f6c94bcaee00cf313b1c311cc6bcc411174d409ea62ac92c"
+    },
+    {
+      "path": "library/libfile_b8fdba7bc6a081919656ea19dc262dbe/Sigma-CODEX-R05-CDX-GEN(1).zip",
+      "bytes": 4754,
+      "sha256": "dff1f92f47f54647b1da1a6b00f8727ed4e9152fde18ca4fa8e97c5a9f140715"
+    },
+    {
+      "path": "library/libfile_b99a95cd32b48191a73c232825370c03/IMG_3583.jpeg",
+      "bytes": 218151,
+      "sha256": "5780cce8b63fca23297423748fd899f32ab94d98fd0e061af070d76e0c72af81"
+    },
+    {
+      "path": "library/libfile_bce8bc32eb0c81919c91ca0676500146/DRME-T2-NACRE-v0.1.2-exp.zip",
+      "bytes": 508523,
+      "sha256": "25e1d8d62a4b4f531035215d1a9e8b6ac01dc65f323904078e1b75a8c0fa04d7"
+    },
+    {
+      "path": "library/libfile_c5cd75f49c0481919b9f5a9324c0800e/DRME-T2-Second-Order-Nacre-Design.zip",
+      "bytes": 154179,
+      "sha256": "24ddc65fc484d2d0784d282dc629547bb3af66deb4ec9e20386daabd901ad608"
+    },
+    {
+      "path": "library/libfile_c9114f43c4a08191be1f3c7b15fec889/v15044gf0000dckt3ofog65hb7bnubq0.mp4",
+      "bytes": 21567203,
+      "sha256": "b9f499bf2956e88dc43db1afe528d22f00ec83b13c056d75eaab421af413ef35"
+    },
+    {
+      "path": "library/libfile_d76bcf3a117c81919c01623a37f55cf8/DRME-T2-BUILD-H-v0.1.3-exp(3).zip",
+      "bytes": 63741,
+      "sha256": "cdc3913592474c35d91dce758a786f034c339314106853a69e7838b6672b9887"
+    },
+    {
+      "path": "library/libfile_dd06d04d12408191b14214bc0a1f7774/Sigma-ERC-ECI-v0.1(1).zip",
+      "bytes": 18397,
+      "sha256": "46970ca97aed36ecc74ba769f26308d7024820fc7b6d5218dd280d0eef165c91"
+    },
+    {
+      "path": "library/libfile_e744394e1cc881918f280757846963f1/Sigma-CODEX-R04-validation(1).zip",
+      "bytes": 18683,
+      "sha256": "543d8a1c3b0b9593f10ad37307d2c2e34fddeb281fdeb00b47f0a5f9d52a4767"
+    },
+    {
+      "path": "library/libfile_e793cb9504a48191a219a7242422b71c/DRME-T2-BUILD-H-v0.1.3-exp(1).zip",
+      "bytes": 63741,
+      "sha256": "cdc3913592474c35d91dce758a786f034c339314106853a69e7838b6672b9887"
+    },
+    {
+      "path": "library/libfile_f33d46528e40819180031117f7d0130a/Sigma-ERC-ECI-v0.1.2.zip",
+      "bytes": 23410,
+      "sha256": "ece0802132ec0a11808d59c065f13e17b3498074ad85dbd3dcfe316979bbb5ee"
+    },
+    {
+      "path": "restore-extracted.py",
+      "bytes": 1281,
+      "sha256": "e63a62df29f17d1de37561834042e3e2799ed9157b3c3a1be1a22d91435bcb25"
+    },
+    {
+      "path": "workspace/EIDOLON-AETHER-Boundary-Reality-R0.1.zip",
+      "bytes": 207140,
+      "sha256": "31237d868231db1117954a015a55892f8df667d833952f561e2f586d66b79697"
+    },
+    {
+      "path": "workspace/EIDOLON-AETHER-Boundary-Reality-Research.md",
+      "bytes": 29308,
+      "sha256": "bd7092fb83febe0e68a8240afb827542c7a946b01947c607c0197c3c90acb6fe"
+    },
+    {
+      "path": "workspace/attachments/Pasted text(20261224-131213).txt",
+      "bytes": 23653,
+      "sha256": "e15a519535e76295a59cb06c1f6da83e9c600a78c2eee146499d4704c9e2c63e"
+    },
+    {
+      "path": "workspace/attachments/Pasted text(20261224-133311).txt",
+      "bytes": 13795,
+      "sha256": "53b1e41517d9ea26e57becb19a408bbf0f0ffbf896909272d78d3076a1a17d35"
+    },
+    {
+      "path": "workspace/attachments/Pasted text(20261224-133625).txt",
+      "bytes": 41569,
+      "sha256": "ef5895ebbe884f338a30db7505ade53e57ad2c14fce9e91c3fab0e66321b59f4"
+    },
+    {
+      "path": "workspace/attachments/Pasted text(20261224-133732).txt",
+      "bytes": 11568,
+      "sha256": "55f27f2365a4511ab8a152de4af8b6875628c8657a0c5efb478312d38d72f347"
+    },
+    {
+      "path": "workspace/attachments/substrate-bin-0.3.zip",
+      "bytes": 11572,
+      "sha256": "2f71354b1ff9c824bc96cb6ee09c74680171dc45f7269f1a05ee00c3a2f4c193"
+    },
+    {
+      "path": "workspace/attachments/substrate-doctor-04v1kxtz.json",
+      "bytes": 96475,
+      "sha256": "b64231b7d48d5d7eb9f18e7110483ca3904e40b8e46aeff2bbcba0071b6b9dd8"
+    },
+    {
+      "path": "workspace/attachments/substrate-doctor-_ezbj8s2.json",
+      "bytes": 40807,
+      "sha256": "0a022c5ace7ae6775ab781e4cd2276953bc2e1e4000e1e38ac11d1574e8563bc"
+    },
+    {
+      "path": "workspace/attachments/substrate-doctor-kxab5b9q.json",
+      "bytes": 40922,
+      "sha256": "87da7484511abf126337be0cfad60419eedceb9309cd16496fbc2fe3e420cc5e"
+    },
+    {
+      "path": "workspace/attachments/substrate-doctor-ngg5g0__.json",
+      "bytes": 83186,
+      "sha256": "47707af908e6cf028d374003b2cf9b1497ceffed80c62c2a66b26b280a25b1fe"
+    },
+    {
+      "path": "workspace/boundary-research/EIDOLON-AETHER-Boundary-Reality-Research.md",
+      "bytes": 29308,
+      "sha256": "bd7092fb83febe0e68a8240afb827542c7a946b01947c607c0197c3c90acb6fe"
+    },
+    {
+      "path": "workspace/boundary-research/SHA256SUMS",
+      "bytes": 880,
+      "sha256": "cf016281c8f075e6bee1a744ae6ea3c83651b5d3e8939524bf042f28a4f37a70"
+    },
+    {
+      "path": "workspace/boundary-research/aether-targeted-retest.log",
+      "bytes": 5804,
+      "sha256": "2d73a311764d8f5843aabcfb7569f168de5f5da70113eed1e3e3c01e0bf75642"
+    },
+    {
+      "path": "workspace/boundary-research/archive-inventory.csv",
+      "bytes": 831925,
+      "sha256": "3f7e2ba229f70a8816bd30e5d9327a6ecdba74d1e7dfda1576d84c700251cea7"
+    },
+    {
+      "path": "workspace/boundary-research/cosmogen-retest.log",
+      "bytes": 1573,
+      "sha256": "a91174ceff5ed61f58c442edec20c8637a34bb10a796a9f1488077472f407e9d"
+    },
+    {
+      "path": "workspace/boundary-research/equation-crosswalk.csv",
+      "bytes": 369424,
+      "sha256": "0dce4c925ca38b9b5576a408382d3f536078505b8e5e7baf1b5bd167a6a4dc4f"
+    },
+    {
+      "path": "workspace/boundary-research/experiment-summary.json",
+      "bytes": 966,
+      "sha256": "1817a5650bc2db2839ac7d98e56a20e676108d7a7326be43ffe56c61bf0a6c0b"
+    },
+    {
+      "path": "workspace/boundary-research/experiments.py",
+      "bytes": 5239,
+      "sha256": "720e0752204ccedf87a081f2d701186b6e1d595e7b8af6587ad9725da01288b6"
+    },
+    {
+      "path": "workspace/boundary-research/index-audit.json",
+      "bytes": 2303,
+      "sha256": "61dc87eb48106916c3cf01767e5eca2327cad67340e2a70cf0c06454aaed85bd"
+    },
+    {
+      "path": "workspace/boundary-research/index_audit.py",
+      "bytes": 2489,
+      "sha256": "7b6da5f9d59045fa2c42e3ce64593629c3d847a719fc929857640a8f8daf2931"
+    },
+    {
+      "path": "workspace/boundary-research/results.json",
+      "bytes": 122012,
+      "sha256": "2d52382ed51d8ef6c5d4633a6ee484d61ca26a1615da45c00b32065f6b2e1c06"
+    },
+    {
+      "path": "workspace/extracted/EIDOLON-COSMOGEN-R0.3/eidolon-proposals/cosmogen/__pycache__/engine.cpython-312.pyc",
+      "bytes": 22026,
+      "sha256": "9d85358ed8900d5e6ed3e425d7707b60d2a85077101894e1ae48f631008f91bf"
+    },
+    {
+      "path": "workspace/extracted/EIDOLON-COSMOGEN-R0.3/eidolon-proposals/cosmogen_r03/__pycache__/r03_engine.cpython-312.pyc",
+      "bytes": 26013,
+      "sha256": "521c37a82336b56ae4caa964796c5a88016c514bc1068cdfeb45a6e5e06b58f9"
+    },
+    {
+      "path": "workspace/extracted/EIDOLON-COSMOGEN-R0.3/eidolon-proposals/cosmogen_r03/__pycache__/r03_server.cpython-312.pyc",
+      "bytes": 4021,
+      "sha256": "7ef52b299cf64f84f5c376deb83d18d54dfd8a58f164a0ed1908ddb57f67b248"
+    },
+    {
+      "path": "workspace/extracted/EIDOLON-COSMOGEN-R0.3/eidolon-proposals/cosmogen_r03/__pycache__/test_http.cpython-312.pyc",
+      "bytes": 3860,
+      "sha256": "0ca1a93d0a789847d1739e7db77f117064f345996053635857b2c37483402ce9"
+    },
+    {
+      "path": "workspace/extracted/EIDOLON-COSMOGEN-R0.3/eidolon-proposals/cosmogen_r03/__pycache__/test_r03.cpython-312.pyc",
+      "bytes": 8725,
+      "sha256": "a41df509afe3569027116b3a47ed2cdd69445afaddbf8699a432df099a79a9b5"
+    },
+    {
+      "path": "workspace/extracted/EIDOLON-COSMOGEN-R0.3/eidolon-proposals/prototype/__pycache__/genesis.cpython-312.pyc",
+      "bytes": 7285,
+      "sha256": "ba8c5cf5a9804e8a8f195324bfe9483130add8be4b65e6f813f1e6ff88aef6b1"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/ae3_effects.cpython-312.pyc",
+      "bytes": 10224,
+      "sha256": "e85d9ec41ab360a0b205fe84181f0582b67cbac94fa30ad316771ef4ffe0b3c4"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/ae3_math.cpython-312.pyc",
+      "bytes": 17880,
+      "sha256": "2a9ef3e65e4e040660f161eb6e2fed63738af64a8ec3453ed368be34af668128"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/ae3_sparse.cpython-312.pyc",
+      "bytes": 9710,
+      "sha256": "93e1e537b0ffb93be7d127e03a543c6ead1b0c9d9896b8079970499346436aa6"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/ae3_workbench.cpython-312.pyc",
+      "bytes": 8307,
+      "sha256": "74eab76264818157e7a1fb571359961208e2b78fce9a57e591843c04ad6aa728"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/ae4_live.cpython-312.pyc",
+      "bytes": 19611,
+      "sha256": "29cd6172db4d36c94507368fdb2839235be40e2fa6fd25ffffdbdef0a60a1217"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/aether_ae2.cpython-312.pyc",
+      "bytes": 18703,
+      "sha256": "b584745704268a1d22858dfe868b84d91e2b76de25872af1dd649412912c64f3"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/aether_effects.cpython-312.pyc",
+      "bytes": 14020,
+      "sha256": "41cb9ddb87182548dd855c7a3102981822fa8e0f2c18e3f9a827f579692043ca"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/aether_hybrid.cpython-312.pyc",
+      "bytes": 12993,
+      "sha256": "e60f03a94d18f2681f7cd47eb4b6aa279181672fca7c89ddc50f95af9a848de1"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/aether_math.cpython-312.pyc",
+      "bytes": 12197,
+      "sha256": "8e94b5c8f47d4665b95b86d1313b3f491b48d712b31869129a26b016166e1d0c"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/aether_state.cpython-312.pyc",
+      "bytes": 10014,
+      "sha256": "eafeb462c90f7f964f0a92935c9ec98b9c857cfe5923128f282f8391e4aee34a"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/independent_calculus.cpython-312.pyc",
+      "bytes": 26289,
+      "sha256": "c6412be5dacb09767eee92db38dad5730111ad44039da71fe2e9fdcdabab93db"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/multisign.cpython-312.pyc",
+      "bytes": 23193,
+      "sha256": "96cd61c61022fad1369d808f8a710ffd2f9ac4329256203e1261a1a4441460ba"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/multisign_layers.cpython-312.pyc",
+      "bytes": 14893,
+      "sha256": "e31a4edd58a8fdabc5e50eb9394ece9c5096432734eddf25b138633f91b5a9fe"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/sigma_codec.cpython-312.pyc",
+      "bytes": 16242,
+      "sha256": "1eab43bca2682b9c5b0a97394c5701e8fe8ad0f02caa0d0ebd6fec0edeee4405"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/sigma_learning.cpython-312.pyc",
+      "bytes": 14966,
+      "sha256": "d5eeb351e11b051f4cff36578304c301a5301569f0f0c2aae71a6eba3f1023ec"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/sigma_multivariate.cpython-312.pyc",
+      "bytes": 12489,
+      "sha256": "fd81e53e08b599bd3700aa28f2dca4d3aa0a1882c47aa4a8a29cbe3bf86af5cc"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/sigma_r10_architecture.cpython-312.pyc",
+      "bytes": 14303,
+      "sha256": "c81438af8e617970d282efbf80768617fd1f719107faa8891a5b3ab6cd16e309"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/sigma_r10_dynamics.cpython-312.pyc",
+      "bytes": 11250,
+      "sha256": "0e0086d722cfb6ecbcc4dfc4d9211f5ef15cacfb56a3c877f3dfdc4b713acb7b"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/sigma_r10_geometry.cpython-312.pyc",
+      "bytes": 20929,
+      "sha256": "3f000edfd8b848b11c38a330d9be6fefdfeb5d723567dad95c97a41e5de8a613"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/sigma_r10_learning.cpython-312.pyc",
+      "bytes": 39651,
+      "sha256": "54e393078c1055b4b2ac186f9daa0f4e27658e3fa1dad22edf2c86233e06aef7"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/sigma_r10_regions.cpython-312.pyc",
+      "bytes": 5913,
+      "sha256": "b893bbe5d41fb8e6f870e0f6f460d2669ebb465f06259aa1695029fdcd6551a4"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/sigma_r10_workbench.cpython-312.pyc",
+      "bytes": 8792,
+      "sha256": "ed50014e6e1941aa409830a04aec60f130494e194c89fd6a48f45a06aee7e11e"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/sigma_r9_codec.cpython-312.pyc",
+      "bytes": 22003,
+      "sha256": "dd302e73821958e6c712a26f83d3cc68964e645b133ac908fb9be895878d306d"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/sigma_r9_dynamics.cpython-312.pyc",
+      "bytes": 25887,
+      "sha256": "ec660f349ebd9d426e627941a97e2199998ab4df1621bfb3243638cd0011959c"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/sigma_r9_geometry.cpython-312.pyc",
+      "bytes": 17874,
+      "sha256": "8c01a4cbad6efe23444dc82d647dc68063dad46df69080efdd1507f18ade6b40"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/test_ae2.cpython-312.pyc",
+      "bytes": 14549,
+      "sha256": "8e1af0e39a921b3025e34794b762865e228eac59447653587e6507ed1a0bb4fc"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/test_ae3.cpython-312.pyc",
+      "bytes": 22805,
+      "sha256": "78e5ea197f32ab610a034f0834094eb3bef80d23f189007fbaec785d38bc32eb"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/test_multisign.cpython-312.pyc",
+      "bytes": 16848,
+      "sha256": "3dcb08481f57254561c2d053fc5f3fc4fd72fbc564680cee4ecd6e46f79b0bce"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/__pycache__/test_r10.cpython-312.pyc",
+      "bytes": 31474,
+      "sha256": "ffbec002e5cb461c0d707aa291734357a7be4b183589dd4b6648178834da9af9"
+    },
+    {
+      "path": "workspace/extracted/aether-R10-COGNITIVE/aether-R10-COGNITIVE/r0/__pycache__/spectral.cpython-312.pyc",
+      "bytes": 7001,
+      "sha256": "ef3bd5b0edb30c9abe708fd0c6db2acc5d8f8fd0730d80ddb5fc7c59d9cf9de3"
+    },
+    {
+      "path": "workspace/generated/drme-trace.py",
+      "bytes": 4131,
+      "sha256": "e8bf04ca142a7ada6d2190dbb5479e87f331ad672a2aad2ba7135cafd0b3c39d"
+    },
+    {
+      "path": "workspace/generated/substrate-04.py",
+      "bytes": 13207,
+      "sha256": "b922b04255e1f11f8cf2d4b83c14cb072971d4dfc73f0a4b46384be0ff13c296"
+    },
+    {
+      "path": "workspace/generated/substrate-doctor.py",
+      "bytes": 9685,
+      "sha256": "35ebfac2f6476f2ce96145f311436b8a69f1afcb38e7abc8ac31c95a4270409b"
+    },
+    {
+      "path": "workspace/generated/substrate.py",
+      "bytes": 5192,
+      "sha256": "783374c22bcb7036c852725ca83967e6a54209b751adc1b0840a4fcb36f20292"
+    },
+    {
+      "path": "workspace/sources/EIDOLON/EIDOLON-AETHER-Full-Export-2026-12-17.zip",
+      "bytes": 21965611,
+      "sha256": "21c763f8774cf0835d2a39d25b41eb08c9d56797da2256e679e5e43ca7799e9c"
+    },
+    {
+      "path": "workspace/sources/EIDOLON/EIDOLON-COSMOGEN-R0.3.zip",
+      "bytes": 87002,
+      "sha256": "7df746b20891098c0eeac6bb9bd11bfc8d04dae8165385b6657ef854e0c4b8ea"
+    },
+    {
+      "path": "workspace/sources/EIDOLON/EIDOLON-EXPORT-INVENTORY.json",
+      "bytes": 932002,
+      "sha256": "4d52d1dfd18b7f8bba6be880139849740bdde0cbaab5b2351e7fa0cbffc79fb1"
+    },
+    {
+      "path": "workspace/sources/EIDOLON/EIDOLON-PROP-001-005-AEON-R0.1.zip",
+      "bytes": 19950,
+      "sha256": "3018a98e64e57655a52d56fb3d51110d459e0dca6f7d4a7bf5f406ce0182bd25"
+    },
+    {
+      "path": "workspace/sources/EIDOLON/EIDOLON-Sigma-SCRIPTOR-R7-P01-2026-12-17.zip",
+      "bytes": 27294503,
+      "sha256": "bc7edd11586bfd27c768fe71171f69870384b3676e097089287f19bfdcf3925b"
+    },
+    {
+      "path": "workspace/sources/EIDOLON/EIDOLON_Space_and_Session_Export_2026-12-16.zip",
+      "bytes": 13805471,
+      "sha256": "267e84a4a14f2aa7a9ae63f55c149077a7be3238596b24553f30ac90479fae54"
+    },
+    {
+      "path": "workspace/sources/EIDOLON/Sigma_Aether_Equation_Index(2).json",
+      "bytes": 1039345,
+      "sha256": "873b6a2802d5eadea974efb49c8be83b2b5037227bf64cf8248558596cf18d1c"
+    },
+    {
+      "path": "workspace/sources/EIDOLON/Sigma_Aether_Hypercompressed_Kernel(2).md",
+      "bytes": 6989,
+      "sha256": "88ec70296d4c0cd602bd44c4d7b423e88c2c9ffdd00488926fca58c3337abca1"
+    },
+    {
+      "path": "workspace/sources/EIDOLON/aether-R10-COGNITIVE.zip",
+      "bytes": 4376034,
+      "sha256": "91a97750f262a12e284c4202d17951fc55ab4d060c9168bc97f7c511af495826"
+    },
+    {
+      "path": "workspace/sources/EIDOLON-Aether-open-ideas.md",
+      "bytes": 24918,
+      "sha256": "dd3497752da3031afe463996b845911d568807b63dc3aff6a27b425147302fa4"
+    },
+    {
+      "path": "workspace/sources/EIDOLON-Aether-source-bibliography.md",
+      "bytes": 17879,
+      "sha256": "e56d5d5e385b7a9a05bd4748cfc572ebd723b6a5450cd66beaa58ca4f075a23b"
+    },
+    {
+      "path": "workspace/sources/sigma-aether-CORTEX-R1.0-CONVERGENCE.zip",
+      "bytes": 998615,
+      "sha256": "7f28f7f4a5a3f8089ac1336035b72fb91063603d3a9d4c4fb89c645486b31cf5"
+    }
+  ]
+}

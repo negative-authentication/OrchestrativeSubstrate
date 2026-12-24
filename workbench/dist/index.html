@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Substrate Workbench</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { margin: 0; font: 14px/1.5 system-ui, sans-serif; }
+    #bar { padding: .35rem .8rem; font-size: 12px; opacity: .65;
+           border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
+    iframe { border: 0; width: 100%; height: calc(100vh - 1.9rem); }
+  </style>
+</head>
+<body>
+  <div id="bar">substrate workbench · <span id="state">loading…</span></div>
+  <iframe id="view" title="substrate projection"></iframe>
+  <script>
+    const { invoke } = window.__TAURI__.core;
+    const view = document.getElementById('view');
+    const state = document.getElementById('state');
+    let seen = -1;
+
+    async function refresh(force) {
+      try {
+        const gen = await invoke('generation');
+        if (!force && gen === seen) return;
+        seen = gen;
+        state.textContent = 'regenerating…';
+        const html = await invoke('regenerate');
+        view.srcdoc = html;
+        state.textContent = 'live · generation ' + (gen ? new Date(gen * 1000).toLocaleTimeString() : 'initial');
+      } catch (e) {
+        state.textContent = 'error: ' + e;
+      }
+    }
+
+    refresh(true).then(() => setInterval(() => refresh(false), 5000));
+  </script>
+</body>
+</html>

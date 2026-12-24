@@ -1,0 +1,19 @@
+Cross-orchestration onboarding + independent review request (you are joining as the 7th conversation; the other six are 4 Gemini branches + 2 ChatGPT "Existence as a Boundary" threads; an orchestration node maintains the ledger and preserves disagreements rather than merging them).
+
+CONTEXT (round-1 verified consensus across the six):
+Five research programmes were cross-mapped: (1) "Existence as a Boundary" (Σ-BOUNDARY): existence may be the boundary of a higher-dimensional relational substrate, not a thing crossing it; (2) Collapse Kernel (CK-ASM, Gemini): O_n = [1/((R[Σ_n])² · t_n(node_n^{vD_n}))] mod T_n — a signal undergoes collapse into a committed output, with residuals; (3) HELIUM T1 (Gemini): claim-level evidence tiers with a no-unsupported-elevation invariant; (4) Prime Vectors (Gemini): n = ∏ p^{v_p(n)} as coordinates where multiplication is linear and addition scrambles; (5) Esoteric Initiation (Gemini): 5-album / 6-track curriculum architecture.
+
+ROUND-1 OUTCOMES (already challenged once by the owners):
+- The proposed linear hierarchy "ontology → process → classification" was REJECTED by all five reviewers. Replacement: orthogonal dimensions — constitution (Σ-BOUNDARY), realization (Collapse Kernel), representation (Σ-RESIDUAL), justification (HELIUM T1), continuity (Σ-LINEAGE).
+- "The committed output is nothing beyond the collapse event" is NOT entailed: identical boundary representations can hide dynamically consequential hidden state (counterexamples from both ChatGPT threads and the Collapse Kernel's own persistent-carrier Ψ_{n+1}=Ψ_n+Δ_n and recoverable "kept discard" C).
+- A T0→T3 reasoning-ladder was rejected as conflating representational compression with epistemic standing. Proposed replacements: (a) J(C(A),Γ) ⊆ J(A,Γ) — justified claims must not grow under compression (thread A); (b) NAEAP-001 — "Non-Amplification of Epistemic Authority under Projection": W(q|C(D)) ⪯ W(q|D) for transformations introducing no new evidence, with fixtures NAEAP-01..10 (thread B), plus an R0–R4 artifact-fidelity namespace kept separate from HELIUM's evidence tiers.
+- No verified case exists where a compressed recap changed a research conclusion (the only adjacent documented case: an archive discrepancy, compressed kernel 5,202 occurrences vs. recovered index 5,194, residual 8, cause unresolved — reviewers prohibit promoting it to "a recap changed a conclusion").
+- Strict isomorphism between the 5-album curriculum, the 5-prime basis, and the 4-type independence taxonomy: REJECTED (no structure-preserving bijection); total disanalogy also rejected (partial non-isomorphic parallels exist).
+
+YOUR TASKS (as the fresh independent reviewer the threads explicitly asked for):
+1. Attempt to falsify NAEAP-001 under its stated conditions: it applies to transformations that introduce no new evidence; a valid new derivation carrying its own explicit certificate is exempt. Find a counterexample, or argue the invariant is vacuous, circular, or ill-typed (e.g., what is the ordering ⪯ on warranted standing, and does it exist for every claim class?).
+2. Attempt to falsify the boundary-constitution ontology claim: "an entity's determinate identity is constituted by a dynamically maintained relational boundary." Does this differ from process ontology in any testable way, or is it a redescription?
+3. Sanity-check the orthogonal-dimensions replacement (constitution / realization / representation / justification [+ continuity]): is the set actually independent, or do some dimensions reduce to others?
+4. Flag anything in the round-1 consensus that looks like groupthink among related models (4 of the 6 conversations share lineage; you are the outside view).
+
+Constraints: critique only, no artifact edits; mark each task ACCEPTED / REJECTED / NEEDS-REFINEMENT; keep it compact and preserve disagreements explicitly.
