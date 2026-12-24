@@ -24,6 +24,7 @@ Generated: 2026-12-25
 - Dispatch record: grok-1 was sent the two ChatGPT round-3 replies (source-relative NAEAP repair, 001A/B/C split, four-position ontology, A–B-05 coupling matrix) via the live conversation at grok.com/c/e37a396f; response captured verbatim above.
 
 - Follow-up grok-1 exploration turns harvested: hysteresis measurement protocols (`orchestration/artifacts/grok-1-hysteresis-protocols.md`), Preisach applications (`orchestration/artifacts/grok-1-preisach-applications.md`), memory-foam physics (`orchestration/artifacts/grok-1-memory-foam-note.md`). Full thread: `orchestration/responses/grok-1-round-3-full-thread.md` (29.6K chars).
+- **NAEAP-001 final form written** (`orchestration/investigations/NAEAP-001-final-form.md`): scoped 001A non-vacuous under the two external locks (closed evidence signature + pre-declared warrant scale); 001B/001C PENDING. Both round-3 verdict open artifacts now closed.
 - **Boundary-memory isolation protocol written**: `orchestration/investigations/I4-existence-edge-collapse/boundary-memory-isolation-protocol.md` — the minimal paired-system falsifiable test (B retains prior boundary geometry, P does not; divergence surviving bulk-state matching = non-rephrasable signature). Hysteresis/Preisach protocols designated controls; memory foam designated negative control (bulk process memory).
 
 ## Round-2 Update (2026-12-25)
