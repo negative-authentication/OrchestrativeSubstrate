@@ -14,6 +14,11 @@ Generated: 2026-12-25
 | `gpt-6b2d48b4` | ChatGPT 6b2d48b4-... | "Existence as a Boundary" research | 106 thinking | 65 reasoning | 2.5M |
 | `grok-1` | Grok (grok.com, 2026-12-25) | Independent outside-view reviewer (onboarded with round-1 consensus) | — | — | new |
 
+## Round-2 Update (2026-12-25)
+- 7th conversation grok-1 (Grok) onboarded as independent outside-view reviewer; its round-2 critique: NAEAP-001 rejected (ill-typed ⪯ + vacuous exemption clause), boundary-constitution needs a falsifiable differentiator, dimensions form a dependency graph not an orthogonal basis, Gemini-lineage groupthink flagged.
+- Round-2 synthesis: `orchestration/investigations/synthesis-2026-12-25-round-2.md`. I3 frozen as cross-orchestration negative result: `orchestration/investigations/I3-album-prime-isomorphism/i3-freeze-record.md`.
+- Round-3 dispatches drafted: gpt-a, gpt-b (Grok critique + gem-4 subsumption ruling), gem-4 (adjudication), grok (verdict on repairs).
+- Standing rule adopted: consensus is counted per evidence family (shared lineage), not per conversation; 4 of 7 conversations are Gemini-lineage.
 ## Recurring Themes (Cross-Doc)
 
 ### 1. Prime Vectors / Exponent Coordination
