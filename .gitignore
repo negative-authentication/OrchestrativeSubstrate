@@ -1,0 +1,5 @@
+connector/target/
+workbench/src-tauri/target/
+__pycache__/
+*.pyc
+node_modules/
